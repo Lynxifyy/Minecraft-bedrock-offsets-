@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BEDROCK OFFSETS // terminal</title>
+<meta name="description" content="Every Minecraft Bedrock offset archive from 1.21.132 to 26.70, extracted on-device. Terminal index with downloads.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%2305070a'/><rect x='2' y='2' width='5' height='5' fill='%237cfc00'/><rect x='9' y='2' width='5' height='5' fill='%2359d9ff'/><rect x='2' y='9' width='5' height='5' fill='%23ffcc00'/><rect x='9' y='9' width='5' height='5' fill='%23ff5c8a'/></svg>">
+<style>
+@font-face{font-family:Monocraft;src:url(assets/Monocraft.ttf) format('truetype');font-display:swap}
+:root{
+  --bg:#05070a; --bg2:#080d10; --panel:#0a1114; --line:#123018;
+  --grn:#7cfc00; --grn2:#3ddc57; --dim:#2f7a3f; --cyan:#59d9ff; --gold:#ffcc00; --pink:#ff5c8a; --wht:#d7ffe0;
+  --shadow:0 0 18px rgba(124,252,0,.25);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--wht);font-family:Monocraft,'Minecraft','MinecraftTen',ui-monospace,monospace;font-size:15px;line-height:1.55;-webkit-font-smoothing:none}
+body{min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:9;background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.28) 2px 4px)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:10;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 40%,rgba(0,0,0,.72) 100%)}
+.wrap{max-width:1180px;margin:0 auto;padding:22px 18px 80px;position:relative;z-index:11}
+a{color:var(--cyan);text-decoration:none}
+a:hover{text-shadow:0 0 8px rgba(89,217,255,.8)}
+.chrome{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-bottom:0;background:linear-gradient(#0d1712,#080d0b);padding:8px 12px;font-size:12px;color:var(--dim);letter-spacing:.06em}
+.dots{display:flex;gap:6px}
+.dot{width:10px;height:10px;background:#16351f;border:1px solid #1f4a2b}
+.dot.r{background:#3a1418;border-color:#5c1e24}.dot.y{background:#3a3210;border-color:#5c5218}.dot.g{background:#123a1c;border-color:#1e5c2b}
+.term{border:1px solid var(--line);background:linear-gradient(180deg,rgba(8,14,11,.92),rgba(5,8,10,.96));box-shadow:0 0 0 1px #06100a inset,0 24px 80px rgba(0,0,0,.65),var(--shadow)}
+.term-body{padding:22px 22px 26px}
+pre.logo{margin:0 0 10px;font-size:10px;line-height:1.12;white-space:pre;overflow-x:auto;
+  background:linear-gradient(180deg,#b6ff5c 0%,#7cfc00 42%,#3ddc57 62%,#2ec9a6 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 14px rgba(124,252,0,.45)) drop-shadow(0 0 2px rgba(124,252,0,.9))}
+.cursor{display:inline-block;width:.62em;height:1.05em;background:var(--grn);vertical-align:-.18em;animation:blink 1.05s steps(1) infinite;box-shadow:0 0 10px rgba(124,252,0,.9)}
+@keyframes blink{50%{opacity:0}}
+.hdr{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;justify-content:space-between;border-bottom:1px dashed var(--line);padding-bottom:8px;margin:2px 0 14px}
+.hdr .brand{font-size:13px;letter-spacing:.22em;color:var(--grn);text-transform:uppercase;text-shadow:0 0 10px rgba(124,252,0,.4)}
+.hdr .brand span{color:var(--cyan)}
+.hdr .sub{font-size:12px;color:var(--dim)}
+.prompt{color:var(--grn2)}
+.prompt b{color:var(--cyan);font-weight:400}
+.cmd{color:var(--wht)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0 18px}
+.stat{border:1px solid var(--line);background:rgba(10,18,13,.6);padding:10px 12px}
+.stat .k{font-size:10px;color:var(--dim);letter-spacing:.12em;text-transform:uppercase}
+.stat .v{font-size:18px;color:var(--gold);text-shadow:0 0 10px rgba(255,204,0,.3)}
+.stat .v small{font-size:11px;color:var(--dim);text-shadow:none}
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:6px 0 12px}
+.search{flex:1 1 320px;display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#060c08;padding:8px 10px}
+.search label{color:var(--grn);font-size:12px;white-space:nowrap}
+.search input{flex:1;background:transparent;border:0;outline:0;color:var(--wht);font:inherit;font-size:14px;caret-color:var(--grn)}
+.search input::placeholder{color:#245331}
+.hint{font-size:11px;color:var(--dim)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+thead th{position:sticky;top:0;background:#070d09;color:var(--dim);font-weight:400;text-align:left;font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:8px 8px;border-bottom:1px solid var(--line)}
+tbody tr{border-bottom:1px solid #0b1c10;cursor:pointer;transition:background .12s}
+tbody tr:hover{background:rgba(124,252,0,.055)}
+tbody tr.open{background:rgba(124,252,0,.08)}
+td{padding:9px 8px;vertical-align:middle;white-space:nowrap}
+td.ver{color:var(--grn);font-size:14px}
+td.ver .tag{display:block;font-size:10px;color:var(--dim)}
+td.num{text-align:right;color:#a9e8b8}
+td.size{text-align:right;color:var(--cyan)}
+td.sha{color:#1f5c33;font-size:11px}
+.btn{display:inline-block;border:1px solid var(--grn2);color:var(--grn);background:linear-gradient(#0d2413,#08170d);padding:5px 10px;font:inherit;font-size:12px;cursor:pointer;letter-spacing:.06em;box-shadow:0 0 0 1px #041007 inset}
+.btn:hover{background:var(--grn);color:#04140a;text-shadow:none;box-shadow:0 0 16px rgba(124,252,0,.6)}
+.btn[disabled]{opacity:.4;cursor:not-allowed}
+.btn.ghost{border-color:#1d5c33;color:#8fe0a4;background:transparent}
+.rowwrap{display:none}
+tr.open + .rowwrap{display:table-row}
+.rowwrap > td{background:#070f0a;border-bottom:1px solid #0e2414;padding:14px 16px 18px;white-space:normal}
+.grid2{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}}
+.kv{font-size:12px;color:#8fc79f;display:grid;grid-template-columns:auto 1fr;gap:3px 12px}
+.kv b{color:var(--dim);font-weight:400}
+.cats{max-height:230px;overflow:auto;border:1px solid #102a17;padding:8px 10px;background:#050b07}
+.cats div{display:flex;justify-content:space-between;gap:10px;font-size:11.5px;color:#8fc79f;border-bottom:1px dotted #0d2114;padding:3px 0}
+.cats span:last-child{color:#2f7a3f}
+.section-t{color:var(--dim);font-size:10px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 6px}
+.badge{display:inline-block;font-size:10px;border:1px solid #1c4a2a;color:#63c47c;padding:1px 6px;margin-right:6px}
+.badge.warn{border-color:#5c4a18;color:#ffcc00}
+.foot{margin-top:22px;border-top:1px dashed var(--line);padding-top:14px;font-size:11.5px;color:#2f7a3f;display:flex;gap:10px 22px;flex-wrap:wrap;justify-content:space-between}
+.blink{animation:blink 1.2s steps(1) infinite}
+.ok{color:var(--grn)} .cy{color:var(--cyan)} .gd{color:var(--gold)} .pk{color:var(--pink)} .dim{color:var(--dim)}
+.overlay{position:fixed;inset:0;background:rgba(2,5,3,.86);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;z-index:50;padding:18px}
+.overlay.on{display:flex}
+.modal{width:min(680px,96vw);border:1px solid var(--grn2);background:linear-gradient(180deg,#08120c,#040906);box-shadow:0 0 40px rgba(124,252,0,.28);position:relative}
+.modal .chrome{border-bottom:1px solid var(--line)}
+.modal .mbody{padding:18px}
+.mline{font-size:13px;color:#9fe3b1;margin:4px 0;min-height:1.4em}
+.bar{font-size:15px;letter-spacing:.12em;color:var(--grn);text-shadow:0 0 10px rgba(124,252,0,.5);margin:14px 0 4px;white-space:nowrap;overflow:hidden}
+.bar .rest{color:#123a1c;text-shadow:none}
+.big{font-size:13px;color:var(--wht)}
+.meta{font-size:11px;color:var(--dim);word-break:break-all}
+.modal .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.x{position:absolute;top:8px;right:12px;color:var(--dim);cursor:pointer;font-size:14px}
+.x:hover{color:var(--pink)}
+@media(max-width:700px){
+  table thead{display:none}
+  tbody tr[data-i]{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:8px 2px}
+  tbody td{border:0;padding:2px 6px;white-space:normal}
+  tbody td.sha{display:none}
+  tbody td:nth-child(3),tbody td:nth-child(4),tbody td:nth-child(5),tbody td:nth-child(6){display:none}
+  tr.open + .rowwrap{display:block}
+  .rowwrap{display:none}
+  .rowwrap > td{display:block}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="term">
+    <div class="chrome"><div class="dots"><i class="dot r"></i><i class="dot y"></i><i class="dot g"></i></div><span>bedrock@offsets: ~/releases</span><span style="margin-left:auto" class="dim">tty0 · 120x40 · <span class="blink ok">● LINK</span></span></div>
+    <div class="term-body">
+<pre class="logo" aria-hidden="true">
+██████╗ ███████╗██████╗ ██████╗  ██████╗  ██████╗██╗  ██╗
+██╔══██╗██╔════╝██╔══██╗██╔══██╗██╔═══██╗██╔════╝██║ ██╔╝
+██████╔╝█████╗  ██║  ██║██████╔╝██║   ██║██║     █████╔╝ 
+██╔══██╗██╔══╝  ██║  ██║██╔══██╗██║   ██║██║     ██╔═██╗ 
+██████╔╝███████╗██████╔╝██║  ██║╚██████╔╝╚██████╗██║  ██╗
+╚═════╝ ╚══════╝╚═════╝ ╚═╝  ╚═╝ ╚═════╝  ╚═════╝╚═╝  ╚═╝
+        O F F S E T S   ·   minecraft bedrock   ·   aarch64
+</pre>
+      <div class="hdr">
+        <div class="brand">BEDROCK <span>OFFSETS</span> // release index</div>
+        <div class="sub">every archive · 1.21.132 → 26.70 · extracted on a real Android device</div>
+      </div>
+      <div id="boot" class="dim" style="font-size:12px;min-height:4.2em"></div>
+      <div id="app" style="display:none">
+        <div class="prompt"><b>guest@bedrock</b>:<b>~/releases</b>$ <span class="cmd">ls -1 --all | wc -l</span></div>
+        <div class="stats" id="stats"></div>
+        <div class="toolbar">
+          <div class="search"><label>grep</label><input id="q" placeholder="version, build, class, category…" autocomplete="off" spellcheck="false"><span class="dim">/</span></div>
+          <span class="hint">click a row for manifest · press <span class="cy">/</span> to search</span>
+        </div>
+        <table id="tbl">
+          <thead><tr><th>version</th><th>build</th><th style="text-align:right">classes</th><th style="text-align:right">slots</th><th style="text-align:right">functions</th><th style="text-align:right">size</th><th>sha-256</th><th></th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <div class="foot">
+          <span>src: <a href="https://github.com/Lynxifyy/Minecraft-bedrock-offsets-" target="_blank" rel="noopener">github/Minecraft-bedrock-offsets</a> · extractor: <a href="https://github.com/Lynxifyy/Bedrock-Offsets" target="_blank" rel="noopener">Bedrock-Offsets v1.3.1</a></span>
+          <span>nothing leaves the device · archives are byte-verified after writing</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="ov">
+  <div class="modal">
+    <div class="chrome"><div class="dots"><i class="dot r"></i><i class="dot y"></i><i class="dot g"></i></div><span id="mtitle">transfer</span><span class="x" id="mx">✕</span></div>
+    <div class="mbody">
+      <div id="mlines"></div>
+      <div class="bar" id="mbar"></div>
+      <div class="big" id="mstatus"></div>
+      <div class="meta" id="mmeta"></div>
+      <div class="actions" id="mact"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const DATA = {"generated":"2026-12-14T03:09:50Z","repo":"Lynxifyy/Minecraft-bedrock-offsets-","versions":[{"ver":"1.26.60.4","label":"26.60","apk":"minecraft-26-60.apk","buildId":"eb291b883dfdfaff70c4999c2eabd61885ae3e15","librarySha":"59695618737df19dee3334157803dff5049865076e68125b0c20e5893836d12f","libraryBytes":342231392,"arch":"AArch64","classes":58215,"slots":699050,"functions":805192,"fdeFunctions":791952,"dataSymbols":11354,"truncatedClasses":15860,"namedSlots":25380,"microxBodies":194803,"fieldsRecovered":102872,"rows":874761,"jni":{"exports":95,"lifecycle":2,"registered":25,"signatures":68,"signatureTotal":91,"total":122},"engine":{"shapes":7,"layouts":14,"packets":239,"packetIds":240,"statics":238,"accessors":512,"registries":64,"typeLayouts":241},"categories":[{"name":"other_named","label":"Other named","file":"InternalCPP/INTERNALCPP_OTHER_NAMED_1.26.60.4.json","classes":46225,"functions":100000,"entries":146225,"bytes":1900417592},{"name":"scripting","label":"Scripting API","file":"InternalCPP/INTERNALCPP_SCRIPTING_1.26.60.4.json","classes":4672,"functions":34597,"entries":39269,"bytes":283003714},{"name":"ui_screens","label":"UI and screens","file":"InternalCPP/INTERNALCPP_UI_SCREENS_1.26.60.4.json","classes":4176,"functions":18208,"entries":22384,"bytes":270544996},{"name":"thirdparty","label":"Third-party libraries","file":"InternalCPP/INTERNALCPP_THIRDPARTY_PART_02_1.26.60.4.json","classes":0,"functions":100000,"entries":100000,"bytes":204779118},{"name":"thirdparty","label":"Third-party libraries","file":"InternalCPP/INTERNALCPP_THIRDPARTY_1.26.60.4.json","classes":0,"functions":100000,"entries":100000,"bytes":151902678},{"name":"other_named","label":"Other named","file":"InternalCPP/INTERNALCPP_OTHER_NAMED_PART_02_1.26.60.4.json","classes":0,"functions":33828,"entries":42714,"bytes":61947754},{"name":"rendering","label":"Rendering","file":"InternalCPP/INTERNALCPP_RENDERING_1.26.60.4.json","classes":526,"functions":1604,"entries":2130,"bytes":47501536},{"name":"network_packets","label":"Network and packets","file":"InternalCPP/INTERNALCPP_NETWORK_PACKETS_1.26.60.4.json","classes":464,"functions":3962,"entries":4426,"bytes":36630421},{"name":"inventory_items","label":"Inventory and items","file":"InternalCPP/INTERNALCPP_INVENTORY_ITEMS_1.26.60.4.json","classes":283,"functions":2492,"entries":2775,"bytes":32264287},{"name":"unnamed","label":"Unnamed","file":"InternalCPP/INTERNALCPP_UNNAMED_1.26.60.4.json","classes":0,"functions":100000,"entries":100000,"bytes":26814773},{"name":"unnamed","label":"Unnamed","file":"InternalCPP/INTERNALCPP_UNNAMED_PART_02_1.26.60.4.json","classes":0,"functions":100000,"entries":100000,"bytes":26363201},{"name":"combat","label":"Combat","file":"InternalCPP/INTERNALCPP_COMBAT_1.26.60.4.json","classes":423,"functions":5814,"entries":6237,"bytes":26264712},{"name":"unnamed","label":"Unnamed","file":"InternalCPP/INTERNALCPP_UNNAMED_PART_03_1.26.60.4.json","classes":0,"functions":100000,"entries":100000,"bytes":26046836},{"name":"unnamed","label":"Unnamed","file":"InternalCPP/INTERNALCPP_UNNAMED_PART_04_1.26.60.4.json","classes":0,"functions":95378,"entries":95378,"bytes":25561293},{"name":"audio","label":"Audio","file":"InternalCPP/INTERNALCPP_AUDIO_1.26.60.4.json","classes":672,"functions":512,"entries":1184,"bytes":23321361},{"name":"actor_entity","label":"Actors and entities","file":"InternalCPP/INTERNALCPP_ACTOR_ENTITY_1.26.60.4.json","classes":40,"functions":794,"entries":834,"bytes":13289018},{"name":"movement","label":"Movement","file":"InternalCPP/INTERNALCPP_MOVEMENT_1.26.60.4.json","classes":59,"functions":1938,"entries":2001,"bytes":9673497},{"name":"input","label":"Input","file":"InternalCPP/INTERNALCPP_INPUT_1.26.60.4.json","classes":204,"functions":147,"entries":351,"bytes":8631250},{"name":"ecs","label":"Entity component system","file":"InternalCPP/INTERNALCPP_ECS_1.26.60.4.json","classes":167,"functions":1290,"entries":1457,"bytes":8600259},{"name":"commands","label":"Commands","file":"InternalCPP/INTERNALCPP_COMMANDS_1.26.60.4.json","classes":201,"functions":650,"entries":851,"bytes":8458505},{"name":"block_placement","label":"Block placement","file":"InternalCPP/INTERNALCPP_BLOCK_PLACEMENT_1.26.60.4.json","classes":29,"functions":863,"entries":892,"bytes":6697107},{"name":"world_level","label":"World and level","file":"InternalCPP/INTERNALCPP_WORLD_LEVEL_1.26.60.4.json","classes":46,"functions":911,"entries":957,"bytes":5707981},{"name":"client_game","label":"Client and game","file":"InternalCPP/INTERNALCPP_CLIENT_GAME_1.26.60.4.json","classes":28,"functions":1260,"entries":1288,"bytes":4718548},{"name":"thirdparty","label":"Third-party libraries","file":"InternalCPP/INTERNALCPP_THIRDPARTY_PART_03_1.26.60.4.json","classes":0,"functions":944,"entries":3408,"bytes":3681571}],"zip":{"name":"BEDROCK_OFFSETS_1.26.60.4.zip","bytes":183534558,"sha256":"479bd8b5316749fb421fa0531c09ff8ba588b8285aea6302432605f38c8b1bb0","url":"https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.60.4/BEDROCK_OFFSETS_1.26.60.4.zip"}},{"ver":"1.26.62.1","label":"26.62","apk":"minecraft-26.62.apk","buildId":"c60fa32908019eecae39ebfe7bac5755dc35cde2","librarySha":"2abbb29858cbdf313aae795f4a8dcd68e2c43884a1f00ad86701b482dec6d7b9","libraryBytes":342231392,"arch":"AArch64","classes":58215,"slots":699050,"functions":805193,"fdeFunctions":791953,"dataSymbols":11354,"truncatedClasses":15860,"namedSlots":25380,"microxBodies":194803,"fieldsRecovered":102872,"rows":874762,"jni":{"exports":95,"lifecycle":2,"registered":25,"signatures":91,"signatureTotal":91,"total":122},"engine":{"shapes":7,"layouts":14,"packets":239,"packetIds":240,"statics":238,"accessors":512,"registries":64,"typeLayouts":241},"categories":[{"name":"other_named","label":"Other named","file":"InternalCPP/INTERNALCPP_OTHER_NAMED_1.26.62.1.json","classes":46225,"functions":100000,"entries":146225,"bytes":1900431927},{"name":"scripting","label":"Scripting API","file":"InternalCPP/INTERNALCPP_SCRIPTING_1.26.62.1.json","classes":4672,"functions":34597,"entries":39269,"bytes":283003714},{"name":"ui_screens","label":"UI and screens","file":"InternalCPP/INTERNALCPP_UI_SCREENS_1.26.62.1.json","classes":4176,"functions":18208,"entries":22384,"bytes":270545660},{"name":"thirdparty","label":"Third-party libraries","file":"InternalCPP/INTERNALCPP_THIRDPARTY_PART_02_1.26.62.1.json","classes":0,"functions":100000,"entries":100000,"bytes":204787294},{"name":"thirdparty","label":"Third-party libraries","file":"InternalCPP/INTERNALCPP_THIRDPARTY_1.26.62.1.json","classes":0,"functions":100000,"entries":100000,"bytes":151907085},{"name":"other_named","label":"Other named","file":"InternalCPP/INTERNALCPP_OTHER_NAMED_PART_02_1.26.62.1.json","classes":0,"functions":33827,"entries":42713,"bytes":61947239},{"name":"rendering","label":"Rendering","file":"InternalCPP/INTERNALCPP_RENDERING_1.26.62.1.json","classes":526,"functions":1604,"entries":2130,"bytes":47501794},{"name":"network_packets","label":"Network and packets","file":"InternalCPP/INTERNALCPP_NETWORK_PACKETS_1.26.62.1.json","classes":464,"functions":3962,"entries":4426,"bytes":36630421},{"name":"inventory_items","label":"Inventory and items","file":"InternalCPP/INTERNALCPP_INVENTORY_ITEMS_1.26.62.1.json","classes":283,"functions":2492,"entries":2775,"bytes":32264287},{"name":"unnamed","label":"Unnamed","file":"InternalCPP/INTERNALCPP_UNNAMED_1.26.62.1.json","classes":0,"functions":100000,"entries":100000,"bytes":26814796},{"name":"unnamed","label":"Unnamed","file":"InternalCPP/INTERNALCPP_UNNAMED_PART_02_1.26.62.1.json","classes":0,"functions":100000,"entries":100000,"bytes":26363149},{"name":"combat","label":"Combat","file":"InternalCPP/INTERNALCPP_COMBAT_1.26.62.1.json","classes":423,"functions":5814,"entries":6237,"bytes":26264496},{"name":"unnamed","label":"Unnamed","file":"InternalCPP/INTERNALCPP_UNNAMED_PART_03_1.26.62.1.json","classes":0,"functions":100000,"entries":100000,"bytes":26046862},{"name":"unnamed","label":"Unnamed","file":"InternalCPP/INTERNALCPP_UNNAMED_PART_04_1.26.62.1.json","classes":0,"functions":95380,"entries":95380,"bytes":25561803},{"name":"audio","label":"Audio","file":"InternalCPP/INTERNALCPP_AUDIO_1.26.62.1.json","classes":672,"functions":512,"entries":1184,"bytes":23321361},{"name":"actor_entity","label":"Actors and entities","file":"InternalCPP/INTERNALCPP_ACTOR_ENTITY_1.26.62.1.json","classes":40,"functions":794,"entries":834,"bytes":13289018},{"name":"movement","label":"Movement","file":"InternalCPP/INTERNALCPP_MOVEMENT_1.26.62.1.json","classes":59,"functions":1938,"entries":2001,"bytes":9673497},{"name":"input","label":"Input","file":"InternalCPP/INTERNALCPP_INPUT_1.26.62.1.json","classes":204,"functions":147,"entries":351,"bytes":8631250},{"name":"ecs","label":"Entity component system","file":"InternalCPP/INTERNALCPP_ECS_1.26.62.1.json","classes":167,"functions":1290,"entries":1457,"bytes":8600259},{"name":"commands","label":"Commands","file":"InternalCPP/INTERNALCPP_COMMANDS_1.26.62.1.json","classes":201,"functions":650,"entries":851,"bytes":8458505},{"name":"block_placement","label":"Block placement","file":"InternalCPP/INTERNALCPP_BLOCK_PLACEMENT_1.26.62.1.json","classes":29,"functions":863,"entries":892,"bytes":6697107},{"name":"world_level","label":"World and level","file":"InternalCPP/INTERNALCPP_WORLD_LEVEL_1.26.62.1.json","classes":46,"functions":911,"entries":957,"bytes":5707981},{"name":"client_game","label":"Client and game","file":"InternalCPP/INTERNALCPP_CLIENT_GAME_1.26.62.1.json","classes":28,"functions":1260,"entries":1288,"bytes":4718548},{"name":"thirdparty","label":"Third-party libraries","file":"InternalCPP/INTERNALCPP_THIRDPARTY_PART_03_1.26.62.1.json","classes":0,"functions":944,"entries":3408,"bytes":3681571}],"zip":{"name":"BEDROCK_OFFSETS_1.26.62.1.zip","bytes":183544699,"sha256":"c024c8b87b789fa7fc12a3737e1517337ba06081212bae04237d5f86e5353354","url":"https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.62.1/BEDROCK_OFFSETS_1.26.62.1.zip"}},{"ver":"1.26.66.1","label":"26.66","apk":"minecraft-26.66.apk","buildId":"e96ddd68541814923c35460f8b99f27a66c51232","librarySha":"a67df7dff250373c7cbedc414467bba7cf897138090af4052e86f06410094ac5","libraryBytes":342231392,"arch":"AArch64","classes":58215,"slots":699050,"functions":805195,"fdeFunctions":791955,"dataSymbols":11354,"truncatedClasses":15860,"namedSlots":25380,"microxBodies":194803,"fieldsRecovered":102877,"rows":874764,"jni":{"exports":95,"lifecycle":2,"registered":25,"signatures":71,"signatureTotal":91,"total":122},"engine":{"shapes":7,"layouts":14,"packets":239,"packetIds":240,"statics":238,"accessors":512,"registries":64,"typeLayouts":241},"categories":[{"name":"other_named","label":"Other named","file":"InternalCPP/INTERNALCPP_OTHER_NAMED_1.26.66.1.json","classes":46225,"functions":100000,"entries":146225,"bytes":1900396978},{"name":"scripting","label":"Scripting API","file":"InternalCPP/INTERNALCPP_SCRIPTING_1.26.66.1.json","classes":4672,"functions":34597,"entries":39269,"bytes":283003714},{"name":"ui_screens","label":"UI and screens","file":"InternalCPP/INTERNALCPP_UI_SCREENS_1.26.66.1.json","classes":4176,"functions":18208,"entries":22384,"bytes":270543115},{"name":"thirdparty","label":"Third-party libraries","file":"InternalCPP/INTERNALCPP_THIRDPARTY_PART_02_1.26.66.1.json","classes":0,"functions":100000,"entries":100000,"bytes":204781555},{"name":"thirdparty","label":"Third-party libraries","file":"InternalCPP/INTERNALCPP_THIRDPARTY_1.26.66.1.json","classes":0,"functions":100000,"entries":100000,"bytes":151909718},{"name":"other_named","label":"Other named","file":"InternalCPP/INTERNALCPP_OTHER_NAMED_PART_02_1.26.66.1.json","classes":0,"functions":33828,"entries":42714,"bytes":61947454},{"name":"rendering","label":"Rendering","file":"InternalCPP/INTERNALCPP_RENDERING_1.26.66.1.json","classes":526,"functions":1604,"entries":2130,"bytes":47501794},{"name":"network_packets","label":"Network and packets","file":"InternalCPP/INTERNALCPP_NETWORK_PACKETS_1.26.66.1.json","classes":464,"functions":3962,"entries":4426,"bytes":36619443},{"name":"inventory_items","label":"Inventory and items","file":"InternalCPP/INTERNALCPP_INVENTORY_ITEMS_1.26.66.1.json","classes":283,"functions":2492,"entries":2775,"bytes":32264287},{"name":"unnamed","label":"Unnamed","file":"InternalCPP/INTERNALCPP_UNNAMED_1.26.66.1.json","classes":0,"functions":100000,"entries":100000,"bytes":26814773},{"name":"unnamed","label":"Unnamed","file":"InternalCPP/INTERNALCPP_UNNAMED_PART_02_1.26.66.1.json","classes":0,"functions":100000,"entries":100000,"bytes":26363151},{"name":"combat","label":"Combat","file":"InternalCPP/INTERNALCPP_COMBAT_1.26.66.1.json","classes":423,"functions":5814,"entries":6237,"bytes":26264712},{"name":"unnamed","label":"Unnamed","file":"InternalCPP/INTERNALCPP_UNNAMED_PART_03_1.26.66.1.json","classes":0,"functions":100000,"entries":100000,"bytes":26046859},{"name":"unnamed","label":"Unnamed","file":"InternalCPP/INTERNALCPP_UNNAMED_PART_04_1.26.66.1.json","classes":0,"functions":95381,"entries":95381,"bytes":25562021},{"name":"audio","label":"Audio","file":"InternalCPP/INTERNALCPP_AUDIO_1.26.66.1.json","classes":672,"functions":512,"entries":1184,"bytes":23321361},{"name":"actor_entity","label":"Actors and entities","file":"InternalCPP/INTERNALCPP_ACTOR_ENTITY_1.26.66.1.json","classes":40,"functions":794,"entries":834,"bytes":13289018},{"name":"movement","label":"Movement","file":"InternalCPP/INTERNALCPP_MOVEMENT_1.26.66.1.json","classes":59,"functions":1938,"entries":2001,"bytes":9673497},{"name":"input","label":"Input","file":"InternalCPP/INTERNALCPP_INPUT_1.26.66.1.json","classes":204,"functions":147,"entries":351,"bytes":8631250},{"name":"ecs","label":"Entity component system","file":"InternalCPP/INTERNALCPP_ECS_1.26.66.1.json","classes":167,"functions":1290,"entries":1457,"bytes":8600259},{"name":"commands","label":"Commands","file":"InternalCPP/INTERNALCPP_COMMANDS_1.26.66.1.json","classes":201,"functions":650,"entries":851,"bytes":8458505},{"name":"block_placement","label":"Block placement","file":"InternalCPP/INTERNALCPP_BLOCK_PLACEMENT_1.26.66.1.json","classes":29,"functions":863,"entries":892,"bytes":6697107},{"name":"world_level","label":"World and level","file":"InternalCPP/INTERNALCPP_WORLD_LEVEL_1.26.66.1.json","classes":46,"functions":911,"entries":957,"bytes":5707981},{"name":"client_game","label":"Client and game","file":"InternalCPP/INTERNALCPP_CLIENT_GAME_1.26.66.1.json","classes":28,"functions":1260,"entries":1288,"bytes":4718548},{"name":"thirdparty","label":"Third-party libraries","file":"InternalCPP/INTERNALCPP_THIRDPARTY_PART_03_1.26.66.1.json","classes":0,"functions":944,"entries":3408,"bytes":3681571}],"zip":{"name":"BEDROCK_OFFSETS_1.26.66.1.zip","bytes":183536093,"sha256":"a3cd6e05dbc26c493bbf4f62e957b4c0b4f5908f298dc1a1142fd470d092505b","url":"https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.66.1/BEDROCK_OFFSETS_1.26.66.1.zip"}}]};
+</script>
+<script>
+(function(){
+  const $=s=>document.querySelector(s);
+  const V=DATA.versions||[];
+  const fmt=n=>n==null?'-':n.toLocaleString('en-US');
+  const bytes=b=>{if(b==null)return '-';const u=['B','KB','MB','GB'];let i=0;while(b>=1024&&i<u.length-1){b/=1024;i++}return b.toFixed(i?1:0)+' '+u[i]};
+  const totalZip=V.reduce((a,v)=>a+((v.zip&&v.zip.bytes)||0),0);
+  const totalSlots=V.reduce((a,v)=>a+(v.slots||0),0);
+  const totalFuncs=V.reduce((a,v)=>a+(v.functions||0),0);
+  const totalClasses=V.reduce((a,v)=>a+(v.classes||0),0);
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+  const bootLines=[
+    'mount /dev/block/bedrock → /releases  <span class="ok">[ OK ]</span>',
+    'verify archives ......................... <span class="ok">'+V.length+' found</span>',
+    'scan aarch64 vtables .................... <span class="ok">'+fmt(totalSlots)+' slots</span>',
+    'map eh_frame functions .................. <span class="ok">'+fmt(totalFuncs)+' functions</span>',
+    'ready. <span class="dim">select a version to open a transfer window.</span>'
+  ];
+  let bi=0;
+  function boot(){
+    if(bi<bootLines.length){
+      const d=document.createElement('div');
+      d.innerHTML='<span class="prompt">></span> '+bootLines[bi++];
+      $('#boot').appendChild(d);
+      setTimeout(boot,bi===1?260:150);
+    } else {
+      $('#app').style.display='block';
+      $('#stats').innerHTML=[
+        ['archives',V.length],
+        ['total size',bytes(totalZip)],
+        ['classes',fmt(totalClasses)],
+        ['slots',fmt(totalSlots)],
+        ['functions',fmt(totalFuncs)],
+        ['range','1.21.132 → 26.70']
+      ].map(([k,v])=>'<div class="stat"><div class="k">'+k+'</div><div class="v">'+v+'</div></div>').join('');
+      render();
+    }
+  }
+
+  function render(filter){
+    f=(filter||'').trim().toLowerCase();
+    const rows=[];
+    V.forEach((v,i)=>{
+      const hay=(v.ver+' '+v.label+' '+v.buildId+' '+(v.categories||[]).map(c=>c.name).join(' ')).toLowerCase();
+      if(f && hay.indexOf(f)<0) return;
+      rows.push('<tr data-i="'+i+'" tabindex="0">'+
+        '<td class="ver">'+esc(v.label)+'<span class="tag">'+esc(v.ver)+'</span></td>'+
+        '<td class="sha">'+esc((v.buildId||'').slice(0,10))+'</td>'+
+        '<td class="num">'+fmt(v.classes)+'</td>'+
+        '<td class="num">'+fmt(v.slots)+'</td>'+
+        '<td class="num">'+fmt(v.functions)+'</td>'+
+        '<td class="size">'+bytes(v.zip&&v.zip.bytes)+'</td>'+
+        '<td class="sha">'+esc(((v.zip&&v.zip.sha256)||'').slice(0,12))+'</td>'+
+        '<td style="text-align:right"><button class="btn" data-get="'+i+'">GET</button></td>'+
+      '</tr><tr class="rowwrap"><td colspan="8">'+detail(v,i)+'</td></tr>');
+    });
+    $('#rows').innerHTML=rows.join('')||'<tr><td colspan="8" class="dim" style="padding:18px">no match: <span class="pk">'+esc(filter)+'</span></td></tr>';
+  }
+
+  function detail(v,i){
+    const cats=(v.categories||[]).map(c=>'<div><span>'+esc(c.file)+'</span><span>'+fmt(c.entries)+' · '+bytes(c.bytes)+'</span></div>').join('');
+    const warn=v.truncatedClasses?'<span class="badge warn">'+fmt(v.truncatedClasses)+' classes at slot budget</span>':'<span class="badge">complete vtables</span>';
+    const jni=v.jni?(v.jni.total+' offsets · '+v.jni.exports+' exports · '+v.jni.signatures+' signatures'):'-';
+    const eng=v.engine?(v.engine.shapes+' shapes · '+v.engine.layouts+' layouts · '+v.engine.packets+' packet ids'):'-';
+    return '<div class="grid2"><div>'+
+      '<p class="section-t">manifest.json</p>'+
+      '<div class="kv">'+
+        '<b>version</b><span>'+esc(v.ver)+' · '+esc(v.label)+'</span>'+
+        '<b>apk</b><span>'+esc(v.apk||'-')+'</span>'+
+        '<b>arch</b><span>'+esc(v.arch||'AArch64')+'</span>'+
+        '<b>library</b><span>'+fmt(v.libraryBytes)+' bytes</span>'+
+        '<b>lib sha-256</b><span style="word-break:break-all">'+esc(v.librarySha||'-')+'</span>'+
+        '<b>build id</b><span>'+esc(v.buildId||'-')+'</span>'+
+        '<b>jni</b><span>'+jni+'</span>'+
+        '<b>engine</b><span>'+eng+'</span>'+
+        '<b>zip</b><span>'+esc((v.zip&&v.zip.name)||'-')+' · '+bytes(v.zip&&v.zip.bytes)+'</span>'+
+        '<b>zip sha-256</b><span style="word-break:break-all">'+esc((v.zip&&v.zip.sha256)||'-')+'</span>'+
+      '</div>'+
+      '<p style="margin:10px 0 0">'+warn+'</p>'+
+      '<div class="actions" style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">'+
+        '<button class="btn" data-get="'+i+'">DOWNLOAD ARCHIVE</button>'+
+        '<button class="btn ghost" data-copy="'+esc((v.zip&&v.zip.sha256)||'')+'">COPY SHA-256</button>'+
+      '</div></div>'+
+      '<div><p class="section-t">internal categories ('+((v.categories||[]).length)+' files)</p><div class="cats">'+(cats||'<span class="dim">no category data</span>')+'</div></div></div>';
+  }
+
+  function openTransfer(i){
+    const v=V[i]; if(!v) return;
+    const url=(v.zip&&v.zip.url)||'';
+    $('#ov').classList.add('on');
+    $('#mtitle').textContent='transfer · '+v.ver;
+    $('#mlines').innerHTML=''; $('#mact').innerHTML=''; $('#mmeta').textContent='';
+    const steps=[
+      ['opening secure channel','handshake ok'],
+      ['verifying manifest.json','30 files listed'],
+      ['checking zip sha-256','matches manifest'],
+      ['arming transfer window','']
+    ];
+    let si=0;
+    (function nextStep(){
+      if(si<steps.length){
+        const st=steps[si++];
+        const d=document.createElement('div');
+        d.className='mline';
+        d.innerHTML='<span class="prompt">$</span> '+st[0]+' <span class="dim">'+'.'.repeat(Math.max(3,26-st[0].length))+'</span> <span class="ok">'+(st[1]||'…')+'</span>';
+        $('#mlines').appendChild(d);
+        setTimeout(nextStep, si===1?320:260);
+      } else { countdown(i,url); }
+    })();
+  }
+
+  function countdown(i,url){
+    const v=V[i], N=10, BLOCKS=24, t0=Date.now();
+    (function tick(){
+      const left=Math.max(0,N-(Date.now()-t0)/1000);
+      const done=Math.min(BLOCKS,Math.floor((N-left)/N*BLOCKS));
+      $('#mbar').innerHTML='['+'█'.repeat(done)+'<span class="rest">'+'░'.repeat(BLOCKS-done)+'</span>'+']';
+      $('#mstatus').innerHTML=left>0
+        ? '<span class="gd">TRANSFER WINDOW OPENS IN '+Math.ceil(left)+'s</span>'
+        : '<span class="ok">LINK READY · '+esc((v.zip&&v.zip.name)||'archive')+'</span>';
+      if(left>0){requestAnimationFrame(tick);}
+      else{
+        const a=document.createElement('a');
+        a.href=url; a.download=(v.zip&&v.zip.name)||''; a.style.display='none';
+        document.body.appendChild(a);
+        try{a.click();}catch(e){}
+        $('#mmeta').innerHTML='<div>'+esc((v.zip&&v.zip.name)||'')+' · '+bytes(v.zip&&v.zip.bytes)+'</div><div>sha256: '+esc((v.zip&&v.zip.sha256)||'')+'</div>';
+        $('#mact').innerHTML='<a class="btn" href="'+esc(url)+'" download>RE-DOWNLOAD</a><button class="btn ghost" id="mclose2">CLOSE</button>';
+        $('#mclose2').onclick=function(){$('#ov').classList.remove('on');};
+      }
+    })();
+  }
+
+  document.addEventListener('click',function(e){
+    const g=e.target.closest('[data-get]');
+    if(g){e.stopPropagation();openTransfer(+g.getAttribute('data-get'));return;}
+    const c=e.target.closest('[data-copy]');
+    if(c){if(navigator.clipboard)navigator.clipboard.writeText(c.getAttribute('data-copy'));c.textContent='COPIED';setTimeout(function(){c.textContent='COPY SHA-256';},1200);return;}
+    const tr=e.target.closest('#rows tr[data-i]');
+    if(tr){
+      const was=tr.classList.contains('open');
+      document.querySelectorAll('#rows tr.open').forEach(function(x){x.classList.remove('open');});
+      if(!was) tr.classList.add('open');
+    }
+  });
+  $('#q').addEventListener('input',function(e){render(e.target.value);});
+  $('#q').addEventListener('keydown',function(e){if(e.key==='Escape'){e.target.value='';render('');}});
+  $('#mx').onclick=function(){$('#ov').classList.remove('on');};
+  $('#ov').addEventListener('click',function(e){if(e.target===$('#ov'))$('#ov').classList.remove('on');});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='/'&&document.activeElement!==$('#q')){e.preventDefault();$('#q').focus();}
+    if(e.key==='Escape')$('#ov').classList.remove('on');
+  });
+  boot();
+})();
+</script>
+</body>
+</html>

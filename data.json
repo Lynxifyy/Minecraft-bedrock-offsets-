@@ -1,0 +1,789 @@
+{
+ "generated": "2026-12-14T03:09:50Z",
+ "repo": "Lynxifyy/Minecraft-bedrock-offsets-",
+ "versions": [
+  {
+   "ver": "1.26.60.4",
+   "label": "26.60",
+   "apk": "minecraft-26-60.apk",
+   "buildId": "eb291b883dfdfaff70c4999c2eabd61885ae3e15",
+   "librarySha": "59695618737df19dee3334157803dff5049865076e68125b0c20e5893836d12f",
+   "libraryBytes": 342231392,
+   "arch": "AArch64",
+   "classes": 58215,
+   "slots": 699050,
+   "functions": 805192,
+   "fdeFunctions": 791952,
+   "dataSymbols": 11354,
+   "truncatedClasses": 15860,
+   "namedSlots": 25380,
+   "microxBodies": 194803,
+   "fieldsRecovered": 102872,
+   "rows": 874761,
+   "jni": {
+    "exports": 95,
+    "lifecycle": 2,
+    "registered": 25,
+    "signatures": 68,
+    "signatureTotal": 91,
+    "total": 122
+   },
+   "engine": {
+    "shapes": 7,
+    "layouts": 14,
+    "packets": 239,
+    "packetIds": 240,
+    "statics": 238,
+    "accessors": 512,
+    "registries": 64,
+    "typeLayouts": 241
+   },
+   "categories": [
+    {
+     "name": "other_named",
+     "label": "Other named",
+     "file": "InternalCPP/INTERNALCPP_OTHER_NAMED_1.26.60.4.json",
+     "classes": 46225,
+     "functions": 100000,
+     "entries": 146225,
+     "bytes": 1900417592
+    },
+    {
+     "name": "scripting",
+     "label": "Scripting API",
+     "file": "InternalCPP/INTERNALCPP_SCRIPTING_1.26.60.4.json",
+     "classes": 4672,
+     "functions": 34597,
+     "entries": 39269,
+     "bytes": 283003714
+    },
+    {
+     "name": "ui_screens",
+     "label": "UI and screens",
+     "file": "InternalCPP/INTERNALCPP_UI_SCREENS_1.26.60.4.json",
+     "classes": 4176,
+     "functions": 18208,
+     "entries": 22384,
+     "bytes": 270544996
+    },
+    {
+     "name": "thirdparty",
+     "label": "Third-party libraries",
+     "file": "InternalCPP/INTERNALCPP_THIRDPARTY_PART_02_1.26.60.4.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 204779118
+    },
+    {
+     "name": "thirdparty",
+     "label": "Third-party libraries",
+     "file": "InternalCPP/INTERNALCPP_THIRDPARTY_1.26.60.4.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 151902678
+    },
+    {
+     "name": "other_named",
+     "label": "Other named",
+     "file": "InternalCPP/INTERNALCPP_OTHER_NAMED_PART_02_1.26.60.4.json",
+     "classes": 0,
+     "functions": 33828,
+     "entries": 42714,
+     "bytes": 61947754
+    },
+    {
+     "name": "rendering",
+     "label": "Rendering",
+     "file": "InternalCPP/INTERNALCPP_RENDERING_1.26.60.4.json",
+     "classes": 526,
+     "functions": 1604,
+     "entries": 2130,
+     "bytes": 47501536
+    },
+    {
+     "name": "network_packets",
+     "label": "Network and packets",
+     "file": "InternalCPP/INTERNALCPP_NETWORK_PACKETS_1.26.60.4.json",
+     "classes": 464,
+     "functions": 3962,
+     "entries": 4426,
+     "bytes": 36630421
+    },
+    {
+     "name": "inventory_items",
+     "label": "Inventory and items",
+     "file": "InternalCPP/INTERNALCPP_INVENTORY_ITEMS_1.26.60.4.json",
+     "classes": 283,
+     "functions": 2492,
+     "entries": 2775,
+     "bytes": 32264287
+    },
+    {
+     "name": "unnamed",
+     "label": "Unnamed",
+     "file": "InternalCPP/INTERNALCPP_UNNAMED_1.26.60.4.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 26814773
+    },
+    {
+     "name": "unnamed",
+     "label": "Unnamed",
+     "file": "InternalCPP/INTERNALCPP_UNNAMED_PART_02_1.26.60.4.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 26363201
+    },
+    {
+     "name": "combat",
+     "label": "Combat",
+     "file": "InternalCPP/INTERNALCPP_COMBAT_1.26.60.4.json",
+     "classes": 423,
+     "functions": 5814,
+     "entries": 6237,
+     "bytes": 26264712
+    },
+    {
+     "name": "unnamed",
+     "label": "Unnamed",
+     "file": "InternalCPP/INTERNALCPP_UNNAMED_PART_03_1.26.60.4.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 26046836
+    },
+    {
+     "name": "unnamed",
+     "label": "Unnamed",
+     "file": "InternalCPP/INTERNALCPP_UNNAMED_PART_04_1.26.60.4.json",
+     "classes": 0,
+     "functions": 95378,
+     "entries": 95378,
+     "bytes": 25561293
+    },
+    {
+     "name": "audio",
+     "label": "Audio",
+     "file": "InternalCPP/INTERNALCPP_AUDIO_1.26.60.4.json",
+     "classes": 672,
+     "functions": 512,
+     "entries": 1184,
+     "bytes": 23321361
+    },
+    {
+     "name": "actor_entity",
+     "label": "Actors and entities",
+     "file": "InternalCPP/INTERNALCPP_ACTOR_ENTITY_1.26.60.4.json",
+     "classes": 40,
+     "functions": 794,
+     "entries": 834,
+     "bytes": 13289018
+    },
+    {
+     "name": "movement",
+     "label": "Movement",
+     "file": "InternalCPP/INTERNALCPP_MOVEMENT_1.26.60.4.json",
+     "classes": 59,
+     "functions": 1938,
+     "entries": 2001,
+     "bytes": 9673497
+    },
+    {
+     "name": "input",
+     "label": "Input",
+     "file": "InternalCPP/INTERNALCPP_INPUT_1.26.60.4.json",
+     "classes": 204,
+     "functions": 147,
+     "entries": 351,
+     "bytes": 8631250
+    },
+    {
+     "name": "ecs",
+     "label": "Entity component system",
+     "file": "InternalCPP/INTERNALCPP_ECS_1.26.60.4.json",
+     "classes": 167,
+     "functions": 1290,
+     "entries": 1457,
+     "bytes": 8600259
+    },
+    {
+     "name": "commands",
+     "label": "Commands",
+     "file": "InternalCPP/INTERNALCPP_COMMANDS_1.26.60.4.json",
+     "classes": 201,
+     "functions": 650,
+     "entries": 851,
+     "bytes": 8458505
+    },
+    {
+     "name": "block_placement",
+     "label": "Block placement",
+     "file": "InternalCPP/INTERNALCPP_BLOCK_PLACEMENT_1.26.60.4.json",
+     "classes": 29,
+     "functions": 863,
+     "entries": 892,
+     "bytes": 6697107
+    },
+    {
+     "name": "world_level",
+     "label": "World and level",
+     "file": "InternalCPP/INTERNALCPP_WORLD_LEVEL_1.26.60.4.json",
+     "classes": 46,
+     "functions": 911,
+     "entries": 957,
+     "bytes": 5707981
+    },
+    {
+     "name": "client_game",
+     "label": "Client and game",
+     "file": "InternalCPP/INTERNALCPP_CLIENT_GAME_1.26.60.4.json",
+     "classes": 28,
+     "functions": 1260,
+     "entries": 1288,
+     "bytes": 4718548
+    },
+    {
+     "name": "thirdparty",
+     "label": "Third-party libraries",
+     "file": "InternalCPP/INTERNALCPP_THIRDPARTY_PART_03_1.26.60.4.json",
+     "classes": 0,
+     "functions": 944,
+     "entries": 3408,
+     "bytes": 3681571
+    }
+   ],
+   "zip": {
+    "name": "BEDROCK_OFFSETS_1.26.60.4.zip",
+    "bytes": 183534558,
+    "sha256": "479bd8b5316749fb421fa0531c09ff8ba588b8285aea6302432605f38c8b1bb0",
+    "url": "https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.60.4/BEDROCK_OFFSETS_1.26.60.4.zip"
+   }
+  },
+  {
+   "ver": "1.26.62.1",
+   "label": "26.62",
+   "apk": "minecraft-26.62.apk",
+   "buildId": "c60fa32908019eecae39ebfe7bac5755dc35cde2",
+   "librarySha": "2abbb29858cbdf313aae795f4a8dcd68e2c43884a1f00ad86701b482dec6d7b9",
+   "libraryBytes": 342231392,
+   "arch": "AArch64",
+   "classes": 58215,
+   "slots": 699050,
+   "functions": 805193,
+   "fdeFunctions": 791953,
+   "dataSymbols": 11354,
+   "truncatedClasses": 15860,
+   "namedSlots": 25380,
+   "microxBodies": 194803,
+   "fieldsRecovered": 102872,
+   "rows": 874762,
+   "jni": {
+    "exports": 95,
+    "lifecycle": 2,
+    "registered": 25,
+    "signatures": 91,
+    "signatureTotal": 91,
+    "total": 122
+   },
+   "engine": {
+    "shapes": 7,
+    "layouts": 14,
+    "packets": 239,
+    "packetIds": 240,
+    "statics": 238,
+    "accessors": 512,
+    "registries": 64,
+    "typeLayouts": 241
+   },
+   "categories": [
+    {
+     "name": "other_named",
+     "label": "Other named",
+     "file": "InternalCPP/INTERNALCPP_OTHER_NAMED_1.26.62.1.json",
+     "classes": 46225,
+     "functions": 100000,
+     "entries": 146225,
+     "bytes": 1900431927
+    },
+    {
+     "name": "scripting",
+     "label": "Scripting API",
+     "file": "InternalCPP/INTERNALCPP_SCRIPTING_1.26.62.1.json",
+     "classes": 4672,
+     "functions": 34597,
+     "entries": 39269,
+     "bytes": 283003714
+    },
+    {
+     "name": "ui_screens",
+     "label": "UI and screens",
+     "file": "InternalCPP/INTERNALCPP_UI_SCREENS_1.26.62.1.json",
+     "classes": 4176,
+     "functions": 18208,
+     "entries": 22384,
+     "bytes": 270545660
+    },
+    {
+     "name": "thirdparty",
+     "label": "Third-party libraries",
+     "file": "InternalCPP/INTERNALCPP_THIRDPARTY_PART_02_1.26.62.1.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 204787294
+    },
+    {
+     "name": "thirdparty",
+     "label": "Third-party libraries",
+     "file": "InternalCPP/INTERNALCPP_THIRDPARTY_1.26.62.1.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 151907085
+    },
+    {
+     "name": "other_named",
+     "label": "Other named",
+     "file": "InternalCPP/INTERNALCPP_OTHER_NAMED_PART_02_1.26.62.1.json",
+     "classes": 0,
+     "functions": 33827,
+     "entries": 42713,
+     "bytes": 61947239
+    },
+    {
+     "name": "rendering",
+     "label": "Rendering",
+     "file": "InternalCPP/INTERNALCPP_RENDERING_1.26.62.1.json",
+     "classes": 526,
+     "functions": 1604,
+     "entries": 2130,
+     "bytes": 47501794
+    },
+    {
+     "name": "network_packets",
+     "label": "Network and packets",
+     "file": "InternalCPP/INTERNALCPP_NETWORK_PACKETS_1.26.62.1.json",
+     "classes": 464,
+     "functions": 3962,
+     "entries": 4426,
+     "bytes": 36630421
+    },
+    {
+     "name": "inventory_items",
+     "label": "Inventory and items",
+     "file": "InternalCPP/INTERNALCPP_INVENTORY_ITEMS_1.26.62.1.json",
+     "classes": 283,
+     "functions": 2492,
+     "entries": 2775,
+     "bytes": 32264287
+    },
+    {
+     "name": "unnamed",
+     "label": "Unnamed",
+     "file": "InternalCPP/INTERNALCPP_UNNAMED_1.26.62.1.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 26814796
+    },
+    {
+     "name": "unnamed",
+     "label": "Unnamed",
+     "file": "InternalCPP/INTERNALCPP_UNNAMED_PART_02_1.26.62.1.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 26363149
+    },
+    {
+     "name": "combat",
+     "label": "Combat",
+     "file": "InternalCPP/INTERNALCPP_COMBAT_1.26.62.1.json",
+     "classes": 423,
+     "functions": 5814,
+     "entries": 6237,
+     "bytes": 26264496
+    },
+    {
+     "name": "unnamed",
+     "label": "Unnamed",
+     "file": "InternalCPP/INTERNALCPP_UNNAMED_PART_03_1.26.62.1.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 26046862
+    },
+    {
+     "name": "unnamed",
+     "label": "Unnamed",
+     "file": "InternalCPP/INTERNALCPP_UNNAMED_PART_04_1.26.62.1.json",
+     "classes": 0,
+     "functions": 95380,
+     "entries": 95380,
+     "bytes": 25561803
+    },
+    {
+     "name": "audio",
+     "label": "Audio",
+     "file": "InternalCPP/INTERNALCPP_AUDIO_1.26.62.1.json",
+     "classes": 672,
+     "functions": 512,
+     "entries": 1184,
+     "bytes": 23321361
+    },
+    {
+     "name": "actor_entity",
+     "label": "Actors and entities",
+     "file": "InternalCPP/INTERNALCPP_ACTOR_ENTITY_1.26.62.1.json",
+     "classes": 40,
+     "functions": 794,
+     "entries": 834,
+     "bytes": 13289018
+    },
+    {
+     "name": "movement",
+     "label": "Movement",
+     "file": "InternalCPP/INTERNALCPP_MOVEMENT_1.26.62.1.json",
+     "classes": 59,
+     "functions": 1938,
+     "entries": 2001,
+     "bytes": 9673497
+    },
+    {
+     "name": "input",
+     "label": "Input",
+     "file": "InternalCPP/INTERNALCPP_INPUT_1.26.62.1.json",
+     "classes": 204,
+     "functions": 147,
+     "entries": 351,
+     "bytes": 8631250
+    },
+    {
+     "name": "ecs",
+     "label": "Entity component system",
+     "file": "InternalCPP/INTERNALCPP_ECS_1.26.62.1.json",
+     "classes": 167,
+     "functions": 1290,
+     "entries": 1457,
+     "bytes": 8600259
+    },
+    {
+     "name": "commands",
+     "label": "Commands",
+     "file": "InternalCPP/INTERNALCPP_COMMANDS_1.26.62.1.json",
+     "classes": 201,
+     "functions": 650,
+     "entries": 851,
+     "bytes": 8458505
+    },
+    {
+     "name": "block_placement",
+     "label": "Block placement",
+     "file": "InternalCPP/INTERNALCPP_BLOCK_PLACEMENT_1.26.62.1.json",
+     "classes": 29,
+     "functions": 863,
+     "entries": 892,
+     "bytes": 6697107
+    },
+    {
+     "name": "world_level",
+     "label": "World and level",
+     "file": "InternalCPP/INTERNALCPP_WORLD_LEVEL_1.26.62.1.json",
+     "classes": 46,
+     "functions": 911,
+     "entries": 957,
+     "bytes": 5707981
+    },
+    {
+     "name": "client_game",
+     "label": "Client and game",
+     "file": "InternalCPP/INTERNALCPP_CLIENT_GAME_1.26.62.1.json",
+     "classes": 28,
+     "functions": 1260,
+     "entries": 1288,
+     "bytes": 4718548
+    },
+    {
+     "name": "thirdparty",
+     "label": "Third-party libraries",
+     "file": "InternalCPP/INTERNALCPP_THIRDPARTY_PART_03_1.26.62.1.json",
+     "classes": 0,
+     "functions": 944,
+     "entries": 3408,
+     "bytes": 3681571
+    }
+   ],
+   "zip": {
+    "name": "BEDROCK_OFFSETS_1.26.62.1.zip",
+    "bytes": 183544699,
+    "sha256": "c024c8b87b789fa7fc12a3737e1517337ba06081212bae04237d5f86e5353354",
+    "url": "https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.62.1/BEDROCK_OFFSETS_1.26.62.1.zip"
+   }
+  },
+  {
+   "ver": "1.26.66.1",
+   "label": "26.66",
+   "apk": "minecraft-26.66.apk",
+   "buildId": "e96ddd68541814923c35460f8b99f27a66c51232",
+   "librarySha": "a67df7dff250373c7cbedc414467bba7cf897138090af4052e86f06410094ac5",
+   "libraryBytes": 342231392,
+   "arch": "AArch64",
+   "classes": 58215,
+   "slots": 699050,
+   "functions": 805195,
+   "fdeFunctions": 791955,
+   "dataSymbols": 11354,
+   "truncatedClasses": 15860,
+   "namedSlots": 25380,
+   "microxBodies": 194803,
+   "fieldsRecovered": 102877,
+   "rows": 874764,
+   "jni": {
+    "exports": 95,
+    "lifecycle": 2,
+    "registered": 25,
+    "signatures": 71,
+    "signatureTotal": 91,
+    "total": 122
+   },
+   "engine": {
+    "shapes": 7,
+    "layouts": 14,
+    "packets": 239,
+    "packetIds": 240,
+    "statics": 238,
+    "accessors": 512,
+    "registries": 64,
+    "typeLayouts": 241
+   },
+   "categories": [
+    {
+     "name": "other_named",
+     "label": "Other named",
+     "file": "InternalCPP/INTERNALCPP_OTHER_NAMED_1.26.66.1.json",
+     "classes": 46225,
+     "functions": 100000,
+     "entries": 146225,
+     "bytes": 1900396978
+    },
+    {
+     "name": "scripting",
+     "label": "Scripting API",
+     "file": "InternalCPP/INTERNALCPP_SCRIPTING_1.26.66.1.json",
+     "classes": 4672,
+     "functions": 34597,
+     "entries": 39269,
+     "bytes": 283003714
+    },
+    {
+     "name": "ui_screens",
+     "label": "UI and screens",
+     "file": "InternalCPP/INTERNALCPP_UI_SCREENS_1.26.66.1.json",
+     "classes": 4176,
+     "functions": 18208,
+     "entries": 22384,
+     "bytes": 270543115
+    },
+    {
+     "name": "thirdparty",
+     "label": "Third-party libraries",
+     "file": "InternalCPP/INTERNALCPP_THIRDPARTY_PART_02_1.26.66.1.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 204781555
+    },
+    {
+     "name": "thirdparty",
+     "label": "Third-party libraries",
+     "file": "InternalCPP/INTERNALCPP_THIRDPARTY_1.26.66.1.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 151909718
+    },
+    {
+     "name": "other_named",
+     "label": "Other named",
+     "file": "InternalCPP/INTERNALCPP_OTHER_NAMED_PART_02_1.26.66.1.json",
+     "classes": 0,
+     "functions": 33828,
+     "entries": 42714,
+     "bytes": 61947454
+    },
+    {
+     "name": "rendering",
+     "label": "Rendering",
+     "file": "InternalCPP/INTERNALCPP_RENDERING_1.26.66.1.json",
+     "classes": 526,
+     "functions": 1604,
+     "entries": 2130,
+     "bytes": 47501794
+    },
+    {
+     "name": "network_packets",
+     "label": "Network and packets",
+     "file": "InternalCPP/INTERNALCPP_NETWORK_PACKETS_1.26.66.1.json",
+     "classes": 464,
+     "functions": 3962,
+     "entries": 4426,
+     "bytes": 36619443
+    },
+    {
+     "name": "inventory_items",
+     "label": "Inventory and items",
+     "file": "InternalCPP/INTERNALCPP_INVENTORY_ITEMS_1.26.66.1.json",
+     "classes": 283,
+     "functions": 2492,
+     "entries": 2775,
+     "bytes": 32264287
+    },
+    {
+     "name": "unnamed",
+     "label": "Unnamed",
+     "file": "InternalCPP/INTERNALCPP_UNNAMED_1.26.66.1.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 26814773
+    },
+    {
+     "name": "unnamed",
+     "label": "Unnamed",
+     "file": "InternalCPP/INTERNALCPP_UNNAMED_PART_02_1.26.66.1.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 26363151
+    },
+    {
+     "name": "combat",
+     "label": "Combat",
+     "file": "InternalCPP/INTERNALCPP_COMBAT_1.26.66.1.json",
+     "classes": 423,
+     "functions": 5814,
+     "entries": 6237,
+     "bytes": 26264712
+    },
+    {
+     "name": "unnamed",
+     "label": "Unnamed",
+     "file": "InternalCPP/INTERNALCPP_UNNAMED_PART_03_1.26.66.1.json",
+     "classes": 0,
+     "functions": 100000,
+     "entries": 100000,
+     "bytes": 26046859
+    },
+    {
+     "name": "unnamed",
+     "label": "Unnamed",
+     "file": "InternalCPP/INTERNALCPP_UNNAMED_PART_04_1.26.66.1.json",
+     "classes": 0,
+     "functions": 95381,
+     "entries": 95381,
+     "bytes": 25562021
+    },
+    {
+     "name": "audio",
+     "label": "Audio",
+     "file": "InternalCPP/INTERNALCPP_AUDIO_1.26.66.1.json",
+     "classes": 672,
+     "functions": 512,
+     "entries": 1184,
+     "bytes": 23321361
+    },
+    {
+     "name": "actor_entity",
+     "label": "Actors and entities",
+     "file": "InternalCPP/INTERNALCPP_ACTOR_ENTITY_1.26.66.1.json",
+     "classes": 40,
+     "functions": 794,
+     "entries": 834,
+     "bytes": 13289018
+    },
+    {
+     "name": "movement",
+     "label": "Movement",
+     "file": "InternalCPP/INTERNALCPP_MOVEMENT_1.26.66.1.json",
+     "classes": 59,
+     "functions": 1938,
+     "entries": 2001,
+     "bytes": 9673497
+    },
+    {
+     "name": "input",
+     "label": "Input",
+     "file": "InternalCPP/INTERNALCPP_INPUT_1.26.66.1.json",
+     "classes": 204,
+     "functions": 147,
+     "entries": 351,
+     "bytes": 8631250
+    },
+    {
+     "name": "ecs",
+     "label": "Entity component system",
+     "file": "InternalCPP/INTERNALCPP_ECS_1.26.66.1.json",
+     "classes": 167,
+     "functions": 1290,
+     "entries": 1457,
+     "bytes": 8600259
+    },
+    {
+     "name": "commands",
+     "label": "Commands",
+     "file": "InternalCPP/INTERNALCPP_COMMANDS_1.26.66.1.json",
+     "classes": 201,
+     "functions": 650,
+     "entries": 851,
+     "bytes": 8458505
+    },
+    {
+     "name": "block_placement",
+     "label": "Block placement",
+     "file": "InternalCPP/INTERNALCPP_BLOCK_PLACEMENT_1.26.66.1.json",
+     "classes": 29,
+     "functions": 863,
+     "entries": 892,
+     "bytes": 6697107
+    },
+    {
+     "name": "world_level",
+     "label": "World and level",
+     "file": "InternalCPP/INTERNALCPP_WORLD_LEVEL_1.26.66.1.json",
+     "classes": 46,
+     "functions": 911,
+     "entries": 957,
+     "bytes": 5707981
+    },
+    {
+     "name": "client_game",
+     "label": "Client and game",
+     "file": "InternalCPP/INTERNALCPP_CLIENT_GAME_1.26.66.1.json",
+     "classes": 28,
+     "functions": 1260,
+     "entries": 1288,
+     "bytes": 4718548
+    },
+    {
+     "name": "thirdparty",
+     "label": "Third-party libraries",
+     "file": "InternalCPP/INTERNALCPP_THIRDPARTY_PART_03_1.26.66.1.json",
+     "classes": 0,
+     "functions": 944,
+     "entries": 3408,
+     "bytes": 3681571
+    }
+   ],
+   "zip": {
+    "name": "BEDROCK_OFFSETS_1.26.66.1.zip",
+    "bytes": 183536093,
+    "sha256": "a3cd6e05dbc26c493bbf4f62e957b4c0b4f5908f298dc1a1142fd470d092505b",
+    "url": "https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.66.1/BEDROCK_OFFSETS_1.26.66.1.zip"
+   }
+  }
+ ]
+}
