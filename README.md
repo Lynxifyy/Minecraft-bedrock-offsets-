@@ -5,12 +5,24 @@ Terminal-style index of every Minecraft Bedrock offsets archive, extracted on-de
 
 **Live site:** https://lynxifyy.github.io/Minecraft-bedrock-offsets-/
 
-14 archives, `1.26.23.1` → `1.26.70.3`. Each one is the unmodified
+26 archives, `1.21.132.1` → `1.26.70.3`. Each one is the unmodified
 `BEDROCK_OFFSETS_<version>.zip` produced by the extractor, attached to its release.
 
 | version | archive | classes | slots | functions | size | download |
 |---|---|---|---|---|---|---|
+| **1.21.132** | `1.21.132.1` | 45,828 | 662,686 | 603,631 | 159.4 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.21.132.1/BEDROCK_OFFSETS_1.21.132.1.zip) |
+| **26.0** | `1.26.0.2` | 47,011 | 678,262 | 619,395 | 164.5 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.0.2/BEDROCK_OFFSETS_1.26.0.2.zip) |
+| **26.1** | `1.26.1.1` | 47,011 | 678,262 | 619,396 | 164.5 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.1.1/BEDROCK_OFFSETS_1.26.1.1.zip) |
+| **26.2** | `1.26.2.1` | 47,011 | 678,262 | 619,397 | 164.5 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.2.1/BEDROCK_OFFSETS_1.26.2.1.zip) |
+| **26.3** | `1.26.3.1` | 47,011 | 678,262 | 619,397 | 164.5 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.3.1/BEDROCK_OFFSETS_1.26.3.1.zip) |
+| **26.10** | `1.26.10.4` | 48,376 | 695,751 | 639,048 | 172.3 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.10.4/BEDROCK_OFFSETS_1.26.10.4.zip) |
+| **26.12** | `1.26.12.2` | 48,372 | 695,714 | 639,009 | 172.3 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.12.2/BEDROCK_OFFSETS_1.26.12.2.zip) |
+| **26.13** | `1.26.13.1` | 48,372 | 695,716 | 639,009 | 172.2 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.13.1/BEDROCK_OFFSETS_1.26.13.1.zip) |
+| **26.20** | `1.26.20.4` | 50,196 | 699,050 | 665,746 | 179.2 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.20.4/BEDROCK_OFFSETS_1.26.20.4.zip) |
+| **26.21** | `1.26.21.1` | 50,197 | 699,050 | 665,755 | 179.2 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.21.1/BEDROCK_OFFSETS_1.26.21.1.zip) |
+| **26.22** | `1.26.22.1` | 50,197 | 699,050 | 665,755 | 179.2 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.22.1/BEDROCK_OFFSETS_1.26.22.1.zip) |
 | **26.23** | `1.26.23.1` | 50,197 | 699,050 | 665,755 | 179.2 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.23.1/BEDROCK_OFFSETS_1.26.23.1.zip) |
+| **26.30** | `1.26.30.5` | 51,835 | 699,050 | 687,293 | 178.9 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.30.5/BEDROCK_OFFSETS_1.26.30.5.zip) |
 | **26.31** | `1.26.31.1` | 51,836 | 699,050 | 687,305 | 178.9 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.31.1/BEDROCK_OFFSETS_1.26.31.1.zip) |
 | **26.32** | `1.26.32.2` | 51,839 | 699,050 | 687,300 | 179.0 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.32.2/BEDROCK_OFFSETS_1.26.32.2.zip) |
 | **26.33** | `1.26.33.1` | 51,838 | 699,050 | 687,300 | 179.0 MiB | [zip](https://github.com/Lynxifyy/Minecraft-bedrock-offsets-/releases/download/1.26.33.1/BEDROCK_OFFSETS_1.26.33.1.zip) |
